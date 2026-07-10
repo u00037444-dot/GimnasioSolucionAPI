@@ -13,6 +13,6 @@ namespace GimnasioSolucionAPI.Models
 
         public decimal Monto { get; set; }
 
-        public string ClienteNombre { get; set; } = string.Empty;
+        public string ClienteNombre { get; set; } = string.Empty; 
     }
 }
